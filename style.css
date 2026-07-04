@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: url(imagenes/fondo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cuadro {
+    width: 400px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.gradiente {
+    height: 150px;
+    background: linear-gradient(to right, rgb(224, 148, 148), blue);
+}
+.contenido {
+    padding: 30px;
+    text-align: center;
+}
+h2{
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 8px black; 
+    font-size: 35px;
+}
+h4{
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    text-align: center;
+    margin-bottom: 10px;
+    color: gray;
+}
+button{
+    border: none;
+    padding: 15px 15px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    background: linear-gradient(to right, rgb(61, 242, 255), rgb(41, 255, 130));
+    box-shadow: 0 5px 10px;
+}
